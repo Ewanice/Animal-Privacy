@@ -37,6 +37,7 @@
     th, td { padding: .55rem .7rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
     th { background: var(--pale); }
     .provider { padding: .85rem 1rem; background: var(--pale); border-radius: .4rem; }
+    .provider + .provider { margin-top: .75rem; }
     .provider h3 { margin-top: 0; }
     footer { padding-block: 1.5rem; text-align: center; background: #26303a; color: #fff; }
     footer p { margin-block: .2rem; }
@@ -100,7 +101,7 @@
               <thead><tr><th scope="col">能力</th><th scope="col">用途</th></tr></thead>
               <tbody>
                 <tr><td>网络状态</td><td>读取浏览器提供的连接状态，用于判断是否可以提供联网服务。</td></tr>
-                <tr><td>网络连接</td><td>加载游戏文件，并在您使用相关服务时访问 TapTap 登录、成就、排行榜和云存档。</td></tr>
+                <tr><td>网络连接</td><td>加载游戏文件，并在您使用相关服务时访问 TapTap 登录、成就、排行榜、云存档和激励视频。</td></tr>
                 <tr><td>本地存储</td><td>保存游戏进度、设置、隐私授权状态以及排行榜缓存，并缓存已下载的游戏资源。</td></tr>
               </tbody>
             </table>
@@ -168,7 +169,11 @@
             <p><strong>处理的信息：</strong>与功能有关的账号标识、登录状态、昵称、成绩、名次、成就标识及您选择上传的存档和进度摘要。TapTap 平台为提供其服务处理的认证、设备与网络相关信息，以其公示的隐私政策为准。</p>
             <p><strong>隐私政策地址：</strong><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>。TapTap 账号和平台侧的处理规则也可在 TapTap 客户端查看。</p>
           </div>
-          <p>当前版本未启用广告服务。</p>
+          <div class="provider">
+            <h3>TapTap 小游戏激励视频</h3>
+            <p><strong>使用目的：</strong>禅模式道具用完后，您可以主动选择观看激励视频。平台确认完整观看后，本游戏为您补充 1 个所选道具。</p>
+            <p><strong>处理的信息：</strong>本游戏接收 TapTap 返回的广告播放结果，用于判断是否发放道具。广告请求、展示和播放由 TapTap 平台提供，平台处理的设备与网络相关信息以其在 TapTap 客户端公示的隐私政策为准。</p>
+          </div>
         </section>
 
         <section id="info-protection">
