@@ -6,72 +6,228 @@
   <meta name="description" content="伊瓦尼斯工作室《小动物汤屋》隐私政策">
   <title>《小动物汤屋》隐私政策</title>
   <style>
-    :root { color-scheme: light; font: 16px/1.8 system-ui, "Microsoft YaHei", sans-serif; color: #40342d; background: #faf5ec; }
-    body { margin: 0; }
-    main { max-width: 45rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 3rem); }
-    header { padding: 1rem 0 1.5rem; border-bottom: 1px solid #d9cbbb; }
-    h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); margin: 0 0 .4rem; line-height: 1.35; }
-    h2 { font-size: 1.25rem; margin-top: 2rem; line-height: 1.45; }
-    p, ul { margin: .55rem 0 1rem; }
-    li { margin-bottom: .45rem; }
-    a { color: #39634e; text-underline-offset: .2em; overflow-wrap: anywhere; }
-    .meta, footer { color: #65584d; }
-    footer { border-top: 1px solid #d9cbbb; margin-top: 2.5rem; padding-top: 1rem; }
+    :root { color-scheme: light; --primary: #a91f29; --text: #2d3748; --line: #e5e7eb; --pale: #f7f8fa; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 5rem; }
+    body { margin: 0; background: var(--pale); color: var(--text); font: 1rem/1.8 system-ui, "Microsoft YaHei", sans-serif; overflow-wrap: anywhere; }
+    a { color: var(--primary); text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+    .wrap { width: min(100% - 2rem, 73rem); margin-inline: auto; }
+    .site-header { position: sticky; top: 0; z-index: 1; background: #fff; border-bottom: 1px solid var(--line); }
+    .site-header .wrap { padding-block: .85rem; font-weight: 700; color: var(--primary); }
+    .layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.5rem; align-items: start; padding-block: 1.5rem; }
+    nav, article { background: #fff; border: 1px solid var(--line); border-radius: .5rem; }
+    nav { position: sticky; top: 4.5rem; max-height: calc(100vh - 6rem); overflow: auto; padding: 1rem; }
+    nav h2 { margin: 0 0 .6rem; font-size: 1rem; color: var(--text); }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav li { margin: 0; }
+    nav a { display: block; padding-block: .22rem; font-size: .9rem; }
+    article { padding: clamp(1rem, 3.5vw, 2.2rem); }
+    .policy-header { padding-bottom: 1.1rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); text-align: center; }
+    h1 { color: var(--primary); font-size: clamp(1.5rem, 4vw, 2.15rem); margin: 0 0 .5rem; line-height: 1.4; }
+    .dates { margin: 0; color: #4b5563; font-size: .95rem; }
+    section + section { margin-top: 1.65rem; }
+    h2 { margin: 0 0 .7rem; color: var(--primary); font-size: 1.25rem; line-height: 1.5; }
+    h3 { margin: 1.1rem 0 .45rem; font-size: 1.04rem; }
+    h4 { margin: .9rem 0 .4rem; font-size: 1rem; }
+    p, ul, ol { margin: .45rem 0 .85rem; }
+    li + li { margin-top: .25rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .55rem .7rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--pale); }
+    .provider { padding: .85rem 1rem; background: var(--pale); border-radius: .4rem; }
+    .provider h3 { margin-top: 0; }
+    footer { padding-block: 1.5rem; text-align: center; background: #26303a; color: #fff; }
+    footer p { margin-block: .2rem; }
+    @media (max-width: 47rem) {
+      .layout { grid-template-columns: 1fr; gap: 1rem; }
+      nav { position: static; max-height: none; }
+      nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .8rem; }
+    }
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>《小动物汤屋》隐私政策</h1>
-    <p class="meta">更新及生效日期：<time datetime="2026-11-18">2026 年 11 月 18 日</time></p>
-    <p>《小动物汤屋》由伊瓦尼斯工作室（以下简称“我们”）开发并运营。本政策说明游戏的 Android TapTap 版本如何处理个人信息，以及您可以如何联系我们行使相关权利。</p>
-  </header>
+  <header class="site-header"><div class="wrap">《小动物汤屋》隐私政策</div></header>
+  <div class="wrap layout">
+    <nav aria-label="隐私政策目录">
+      <h2>目录</h2>
+      <ul>
+        <li><a href="#update-date">生效日期</a></li>
+        <li><a href="#app-intro">应用介绍</a></li>
+        <li><a href="#permissions">应用权限说明</a></li>
+        <li><a href="#info-collection">信息收集与使用</a></li>
+        <li><a href="#cookies">Cookie 与本地存储</a></li>
+        <li><a href="#info-storage">信息存储</a></li>
+        <li><a href="#info-sharing">信息共享与披露</a></li>
+        <li><a href="#third-party-sdk">第三方服务</a></li>
+        <li><a href="#info-protection">信息安全保护</a></li>
+        <li><a href="#user-rights">用户权利</a></li>
+        <li><a href="#minor-clause">未成年人条款</a></li>
+        <li><a href="#policy-revision">政策修订</a></li>
+        <li><a href="#scope">适用范围</a></li>
+        <li><a href="#contact-us">联系我们</a></li>
+      </ul>
+    </nav>
 
-  <section>
-    <h2>一、我们如何收集和使用信息</h2>
-    <p>我们按照合法、正当、必要的原则处理信息。游戏会在您阅读并同意本政策后启动 TapSDK。</p>
-    <ul>
-      <li><strong>登录与实名防沉迷。</strong>您通过 TapTap 授权登录时，游戏使用 TapTap 返回的账号标识来识别账号并发起合规检查。实名认证由 TapTap 提供，游戏根据返回的检查结果决定是否允许游玩。游戏不自行设置手机号注册或密码登录，也不读取或在本地保存您的姓名、身份证号码。</li>
-      <li><strong>本地存档。</strong>游戏在设备上保存经营进度、禅模式成绩、已解锁成就及设置，用于继续游戏和恢复偏好。</li>
-      <li><strong>云存档。</strong>您选择上传时，游戏将本地存档和进度摘要发送至 TapTap 云存档。您选择恢复时，游戏从 TapTap 下载对应账号的存档，经您确认后替换本地进度。</li>
-      <li><strong>成就与排行榜。</strong>TapTap 成就同步会提交游戏内已解锁的成就标识。您打开禅模式在线排行榜时，游戏可向 TapTap 提交本机最高分并查询榜单。参与榜单后，您的 TapTap 昵称、成绩和排名可能展示给能够查看该榜单的玩家。</li>
-      <li><strong>联系客服。</strong>您通过电子邮件联系我们时，我们会使用您的邮箱和您主动提供的问题描述来处理和回复请求。请勿在邮件中发送身份证号码、账号密码等与问题无关的敏感信息。</li>
-    </ul>
-  </section>
+    <main>
+      <article>
+        <header class="policy-header">
+          <h1>《小动物汤屋》隐私政策</h1>
+          <p id="update-date" class="dates">更新日期：<time datetime="2026-12-03">2026 年 12 月 3 日</time><br>生效日期：自本政策发布之日起</p>
+        </header>
 
-  <section>
-    <h2>二、应用权限及第三方 SDK</h2>
-    <p>游戏使用网络及网络状态权限，为登录、合规认证、云存档、成就和排行榜提供网络连接。游戏本身没有广告功能，也不为上述功能主动申请通讯录、定位、相机或麦克风权限。</p>
-    <p>游戏接入易玩（上海）网络科技有限公司提供的 TapSDK。为提供相关服务，TapSDK 可能处理账号标识、系统版本、设备型号、CPU 和内存信息、Android ID、网络类型及连接状态，以及相应功能所需的数据。实名认证所需的身份信息由 TapTap 按其流程处理。具体处理范围、目的及权利指引见 <a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>。</p>
-  </section>
+        <section id="app-intro">
+          <p><strong>《小动物汤屋》</strong>是由<strong>伊瓦尼斯工作室</strong>（以下简称“我们”）开发并运营的。我们深知个人信息对您的重要性，我们将按照法律法规的规定，保护您的个人信息及隐私安全。</p>
+          <p>希望您在使用本游戏及相关服务前仔细阅读并理解本隐私政策，以便做出适当的选择。</p>
+          <p><strong>本隐私政策将帮助您了解：</strong></p>
+          <ul>
+            <li>我们会遵循隐私政策收集、使用您的信息，但不会仅因您同意本隐私政策而采用强制捆绑的方式一揽子收集个人信息。</li>
+            <li>当您使用或开启相关功能或使用服务时，为实现功能、服务所必需，我们会收集、使用相关信息。</li>
+            <li>联网启动时，本游戏会在您同意本政策后进入 TapTap 登录流程。离线启动时，您可以直接进入游戏，本地游玩和保存进度无需登录。</li>
+          </ul>
+        </section>
 
-  <section>
-    <h2>三、存储、共享与保护</h2>
-    <p>本地存档保存在您的设备上，您可通过系统的应用数据管理功能清除。云存档、同步的成就和排行榜数据由 TapTap 关联到您的账号并存储。我们仅在处理您反馈所必需的期间保留相关邮件，法律法规另有规定的除外。</p>
-    <p>我们向 TapTap 提供启用相关功能所需的信息。除本政策所列服务、经您授权或法律法规要求的情况外，我们不会向其他方提供您的个人信息。我们会采取合理的措施降低个人信息被未经授权访问或披露的风险。</p>
-  </section>
+        <section id="permissions">
+          <h2>应用权限申请与使用情况说明</h2>
+          <ol>
+            <li>为保障游戏产品功能实现与安全稳定运行，我们使用下列浏览器或游戏平台能力。</li>
+            <li>为保障您的知情权，我们列出这些能力和用途，您可以通过设备、浏览器或 TapTap 提供的设置进行管理。</li>
+            <li>根据产品的升级，使用能力的类型与目的可能会有变动，我们将及时根据这些变动对列表进行调整。</li>
+          </ol>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">能力</th><th scope="col">用途</th></tr></thead>
+              <tbody>
+                <tr><td>网络状态</td><td>读取浏览器提供的连接状态，用于判断是否可以提供联网服务。</td></tr>
+                <tr><td>网络连接</td><td>加载游戏文件，并在您使用相关服务时访问 TapTap 登录、成就、排行榜和云存档。</td></tr>
+                <tr><td>本地存储</td><td>保存游戏进度、设置、隐私授权状态以及排行榜缓存，并缓存已下载的游戏资源。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>本游戏不主动申请通讯录、相机、麦克风、位置或相册权限。</p>
+        </section>
 
-  <section>
-    <h2>四、您的权利</h2>
-    <p>您可以在游戏中退出 TapTap 账号，停止使用依赖该账号的游戏服务。退出登录不会删除云存档或其他已同步数据。若要查阅、更正、删除相关数据，撤回授权或投诉举报，请通过下方邮箱联系我们。我们会核实请求后协助处理。涉及 TapTap 账号注销或由 TapTap 管理的数据，您也可以按 <a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a> 中的指引联系 TapTap。</p>
-  </section>
+        <section id="info-collection">
+          <h2>一、我们如何收集和使用个人信息</h2>
+          <p>在您使用本游戏及服务的过程中，我们将根据合法、正当、必要的原则，收集和使用相关信息，用于保障游戏的基础运行、实现您所使用的功能和服务，以及处理您主动提交的反馈。</p>
+          <h3>（一）我们直接收集与使用的个人信息</h3>
+          <p>我们会按照如下方式处理您在使用服务时主动提供的，以及在您使用相关功能时产生的信息：</p>
+          <h4>1. 保障游戏及相关服务的正常运行</h4>
+          <p>本游戏在您的设备中保存经营进度、禅模式成绩、已解锁的成就和设置，用于继续游戏和恢复偏好。本游戏读取设备的网络连接状态以控制联网功能，这一状态不会发送给我们。</p>
+          <h4>2. 登录游戏和相关服务</h4>
+          <p>当您使用 TapTap 账号登录时，本游戏通过 TapTap 获得登录凭证或登录状态，用于确认游戏服务可用状态。本游戏没有独立注册账号，也不要求您向游戏提交手机号或登录密码。</p>
+          <h4>3. 满足实名认证要求</h4>
+          <p>TapTap 负责平台侧的实名认证和未成年人防沉迷管理。实名信息由 TapTap 按其规则处理，本游戏不要求您向我们提交姓名、身份证号码或证件照片，也不会在游戏内保存此类信息。</p>
+          <h4>4. 成就、排行榜和云存档</h4>
+          <p>您登录后，本游戏可向 TapTap 同步已经解锁的成就标识和禅模式最高分。您查看排行榜时，本游戏会获取并显示 TapTap 昵称、成绩和名次。参与榜单后，这些内容可能向可以查看该榜单的其他玩家展示。离线时仅查看已有榜单缓存。</p>
+          <p>当您主动选择上传云存档时，本游戏会将本机游戏存档和进度摘要发送至 TapTap 云存档。当您主动选择恢复时，本游戏会从 TapTap 读取有关账号的存档，经确认后替换本机进度。普通本地存档不会主动上传。</p>
+          <h4>5. 处理您的反馈</h4>
+          <p>如果您通过电子邮件联系我们，我们会处理您主动提供的邮箱、问题描述和随信提供的材料，用于核实、处理与回复您的请求。请勿在邮件中发送与问题无关的身份证号码、密码等信息。</p>
 
-  <section>
-    <h2>五、未成年人保护</h2>
-    <p>未成年人请在监护人的指导下阅读本政策并使用游戏。不满十四周岁的用户应取得监护人同意。游戏通过 TapTap 的实名认证和防沉迷服务执行相应限制。监护人如需询问或帮助未成年人行使个人信息权益，可通过下方邮箱联系我们。</p>
-  </section>
+          <h3>（二）我们可能从第三方获得的您的个人信息</h3>
+          <p>当您使用 TapTap 联网服务时，我们可能从 TapTap 获得为实现相关功能所需的信息，包括登录凭证或状态、榜单昵称和名次、分数、平台返回的账号标识以及您选择读取的云存档。我们仅为提供相应服务使用这些信息。</p>
+          <h3>（三）收集、使用个人信息目的变更的处理</h3>
+          <p>请您了解，随着我们业务的发展，可能会对游戏功能和提供的服务有所调整变化。处理个人信息的目的、方式或者种类发生变更时，我们会再次进行告知，并在依法需要时重新征得您的同意。</p>
+          <h3>（四）依法无需征得同意收集和使用的个人信息</h3>
+          <p>请您理解，在法律法规规定的情形下，例如为履行法定义务，或者在紧急情况下保护自然人的生命健康和财产安全所必需时，我们可能依法在必要范围内处理个人信息。</p>
+          <p>如信息能单独或结合其他信息识别特定自然人，我们将按照本隐私政策对相关个人信息进行处理与保护。</p>
+        </section>
 
-  <section>
-    <h2>六、政策更新</h2>
-    <p>当游戏功能或信息处理方式发生变化时，我们会更新本政策，并依照适用要求告知您。如有需要重新取得同意的变更，我们会在处理相关信息前征得您的同意。</p>
-  </section>
+        <section id="cookies">
+          <h2>二、对 Cookie 和同类技术的使用</h2>
+          <p>Cookie 和同类技术是互联网中的常用技术。本游戏不自行设置用于广告跟踪的 Cookie。我们使用浏览器或 TapTap 容器提供的本地存储及缓存，保存游戏进度、设置、授权状态、榜单缓存及游戏资源，便于您继续使用服务。</p>
+          <p>我们不会将上述本地存储用于本隐私政策所述目的之外的其他用途。您可以通过浏览器或 TapTap 提供的设置管理本地数据，清除数据可能同时删除本机存档和已下载资源。</p>
+        </section>
 
-  <section>
-    <h2>七、联系我们</h2>
-    <p>如您对本政策或个人信息处理有疑问、意见或请求，请联系伊瓦尼斯工作室，邮箱为 <a href="mailto:ewanice@163.com">ewanice@163.com</a>。</p>
-  </section>
+        <section id="info-storage">
+          <h2>三、我们如何存储个人信息</h2>
+          <h3>（一）信息存储的地点</h3>
+          <p>本地游戏存档、设置、隐私授权记录和榜单缓存保存于您的设备中。上传的云存档、同步的成就和榜单数据由 TapTap 关联至您的账号保存，其存储地点和管理方式见第三方服务方的隐私政策。您主动发送的反馈邮件保存在用于处理反馈的电子邮箱中。</p>
+          <h3>（二）存储期限</h3>
+          <p>我们仅在为提供游戏及服务所必需的期间内保留您的个人信息。超出必要期限后，我们将对我们保存的个人信息进行删除或匿名化处理，但法律法规另有规定的除外。</p>
+          <p>本机进度和设置保留至您清除本地数据或由新存档覆盖；授权记录与榜单缓存可通过撤回授权清除，榜单缓存也可能被新数据替换。云端数据的保存期限和删除方式由 TapTap 按其隐私政策处理。反馈邮件仅保存在处理反馈所需的期间。</p>
+        </section>
 
-  <footer>伊瓦尼斯工作室</footer>
-</main>
+        <section id="info-sharing">
+          <h2>四、我们如何共享、转让、公开披露个人信息</h2>
+          <h3>（一）个人信息的共享、转让</h3>
+          <p>当您使用 TapTap 游戏服务时，本游戏会按本政策说明向 TapTap 提供相关功能所需的成就标识、最高分或您选择上传的存档和进度摘要。除本政策已经说明、经您授权或者法律法规另有规定的情形外，我们不会向第三方共享、转让您的个人信息。</p>
+          <h3>（二）个人信息的公开披露</h3>
+          <p>当您参与公开排行榜时，您的 TapTap 昵称、排行榜分数和名次可能向可以查看榜单的其他玩家展示。除此以外，我们仅在您明确同意或法律法规规定的情况下公开披露您的个人信息。</p>
+          <h3>（三）依法无需征得同意共享、转让、公开披露的个人信息</h3>
+          <p>在履行法定义务或者法律法规规定的其他情形下，我们会依法在必要范围内提供相关信息。对经匿名化处理、不能识别特定自然人且不能复原的信息，我们按照适用法律规定处理。</p>
+        </section>
+
+        <section id="third-party-sdk">
+          <h2>第三方服务</h2>
+          <div class="provider">
+            <h3>TapTap 游戏服务</h3>
+            <p><strong>提供方：</strong>易玩（上海）网络科技有限公司及其关联方。</p>
+            <p><strong>使用目的：</strong>提供 TapTap 登录、成就、排行榜和云存档。实名认证及未成年人防沉迷管理由 TapTap 平台负责。</p>
+            <p><strong>处理的信息：</strong>与功能有关的账号标识、登录状态、昵称、成绩、名次、成就标识及您选择上传的存档和进度摘要。TapTap 平台为提供其服务处理的认证、设备与网络相关信息，以其公示的隐私政策为准。</p>
+            <p><strong>隐私政策地址：</strong><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>。TapTap 账号和平台侧的处理规则也可在 TapTap 客户端查看。</p>
+          </div>
+          <p>当前版本未启用广告服务。</p>
+        </section>
+
+        <section id="info-protection">
+          <h2>五、我们如何保护个人信息安全</h2>
+          <p>（一）我们非常重视您个人信息的安全，将努力采取合理的安全措施（包括技术方面和管理方面）来保护您的个人信息，防止您提供的个人信息被不当使用或未经授权的情况下被访问、公开披露、使用、修改、损坏、丢失或泄露。</p>
+          <p>（二）我们会将所保留的信息限制在实现处理目的的必要范围内，并对可以访问反馈资料的人员和使用范围采取合理管理措施。</p>
+          <p>（三）尽管已经采取合理的安全措施，但请您理解，由于技术的限制以及可能存在的各种恶意手段，我们无法保证信息绝对安全。请您妥善保管 TapTap 账号，避免向他人透露账号密码等信息。</p>
+          <p>（四）一旦发生个人信息安全事件，我们将按照法律法规的要求及时采取补救措施，告知事件的基本情况和可能的影响、已采取或将要采取的处置措施，以及您可自主防范和降低风险的建议。难以逐一告知时，我们会采取合理、有效的方式发布公告，并依法向相关监管部门报告。</p>
+        </section>
+
+        <section id="user-rights">
+          <h2>六、您的权利</h2>
+          <p>我们非常重视您对个人信息的管理，并依法保障您查询、查阅、复制、更正、删除个人信息，撤回同意以及投诉举报的权利。</p>
+          <h3>（一）访问、删除、更正您的个人信息</h3>
+          <p>您可以根据相应游戏功能的指引查看本机进度和榜单信息，也可以通过清除浏览器或 TapTap 容器的数据来清除本机数据。需要查阅、复制、更正或删除我们持有的信息时，可按本政策列明的联系方式联系我们。涉及由 TapTap 管理的数据，请通过 TapTap 公示的方式提出请求。</p>
+          <h3>（二）改变您授权同意范围或撤回授权</h3>
+          <p>联网启动时，您可以关闭游戏以拒绝授权。您可以在主菜单的“隐私服务”中撤回联网授权，停止游戏内的联网服务并清除本机的授权记录及榜单缓存。</p>
+          <p>请您理解，特定的业务功能和服务将需要您的信息才能得以完成。当您撤回同意或授权后，我们无法继续为您提供该授权所对应的功能和服务。您撤回同意或授权的决定，不会影响我们此前基于您的授权而开展的个人信息处理。此前已交给 TapTap 的数据，您可以按 TapTap 的规则另行申请处理。</p>
+          <h3>（三）注销您的账号</h3>
+          <p>本游戏使用 TapTap 账号，没有独立的游戏账号。您如需注销 TapTap 账号，请通过 TapTap 提供的账号管理入口办理。</p>
+          <h3>（四）投诉举报</h3>
+          <p>如果您认为您的个人信息权利可能受到侵害，或者发现侵害个人信息权利的线索，您可以通过邮箱 <a href="mailto:ewanice@163.com">ewanice@163.com</a> 与我们联系，我们核查后会及时反馈您的投诉与举报。</p>
+          <h3>（五）访问隐私政策</h3>
+          <p>您可以在联网启动时的隐私授权页面，或通过游戏主菜单的“隐私服务”，查看本隐私政策的全部内容。</p>
+          <h3>（六）停止运营向您告知</h3>
+          <p>如我们停止运营，我们将及时停止收集您个人信息的活动，将停止运营的通知以逐一送达或公告的形式通知您，并对所持有的您的个人信息进行删除或匿名化处理，法律法规另有规定的除外。</p>
+        </section>
+
+        <section id="minor-clause">
+          <h2>七、未成年人条款</h2>
+          <p>（一）若您是未满 18 周岁的未成年人，在使用本游戏及相关服务前，请在您的父母或其他监护人的指导下共同阅读本隐私政策。涉及处理不满 14 周岁未成年人的个人信息时，应取得其父母或者其他监护人的同意。</p>
+          <p>（二）TapTap 平台根据相关规定提供实名认证和防沉迷管理。本游戏使用 TapTap 提供的登录结果，未成年人在 TapTap 平台上的认证和管理规则以平台公示的信息为准。</p>
+          <p>（三）我们根据国家相关法律法规的规定保护未成年人的个人信息。若发现未经父母或者其他监护人同意收集了不满 14 周岁未成年人的个人信息，我们将依法尽快处理。</p>
+          <p>（四）若您是未成年人的监护人，当您对您所监护的未成年人的个人信息有相关疑问时，请通过本隐私政策公示的联系方式与我们联系。</p>
+        </section>
+
+        <section id="policy-revision">
+          <h2>八、隐私政策的修订和通知</h2>
+          <p>（一）为给您提供更好的服务，游戏及相关服务将不时更新与变化，我们会适时对本隐私政策进行修订，这些修订构成本隐私政策的一部分并具有等同于本隐私政策的效力。</p>
+          <p>（二）本隐私政策更新后，我们会在游戏内或通过其他适当的方式提醒您更新的内容，以便您及时了解本隐私政策的最新版本。依法需要重新取得同意时，我们会在开展相关个人信息处理前重新征得您的同意。</p>
+        </section>
+
+        <section id="scope">
+          <h2>九、适用范围</h2>
+          <p>本隐私政策适用于由我们提供的《小动物汤屋》及相关服务。通过游戏链接访问的其他网站或使用的第三方服务，适用相应提供方的服务条款及隐私政策。我们在接入第三方服务时所处理的信息，仍按照本政策所述方式处理。</p>
+          <p>请您了解，本隐私政策中所述的游戏及相关服务可能会根据您所使用的设备、浏览器、游戏版本及客户端等因素而有所不同。最终的产品和服务以您所使用的游戏及相关服务为准。</p>
+        </section>
+
+        <section id="contact-us">
+          <h2>十、联系我们</h2>
+          <p>如果您对个人信息保护问题及本隐私政策内容有投诉、建议、意见、疑问，您可以通过邮箱 <a href="mailto:ewanice@163.com">ewanice@163.com</a> 与伊瓦尼斯工作室联系。我们会在核查及进行必要的身份核验后及时反馈。</p>
+          <p>如果您不满意我们的回复，还可以向有关主管部门投诉或向有管辖权的法院提起诉讼。</p>
+        </section>
+      </article>
+    </main>
+  </div>
+  <footer><div class="wrap">
+    <p>© 2026 伊瓦尼斯工作室</p>
+    <p>本隐私政策旨在保护用户的个人信息和隐私安全</p>
+  </div></footer>
 </body>
 </html>
